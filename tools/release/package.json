@@ -4,6 +4,6 @@
   "description": "Release tooling only: semantic-release and the plugins .releaserc.json names.",
   "devDependencies": {
     "@semantic-release/exec": "7.1.0",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.1"
   }
 }
